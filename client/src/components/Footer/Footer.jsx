@@ -117,7 +117,7 @@ const Footer = () => {
 
           {/* Bottom Section */}
           <div className="bottomSectionStyle">
-            <span>© 2025 Max ROAS. All right reserved.</span>
+            <span>© {new Date().getFullYear()} Max ROAS. All right reserved.</span>
             <span style={{margin: '0 5px'}} className="hidden md:block" >|</span>
             <a href="/terms" className="legal-link">Terms of Service</a>
             <span style={{margin: '0 5px'}}>|</span>
